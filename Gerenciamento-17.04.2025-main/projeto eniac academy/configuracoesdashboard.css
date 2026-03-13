@@ -1,0 +1,129 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Modo claro (padrão) */
+body,
+.light-mode {
+    background: #f4f4f4;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+.light-mode header {
+    background: #007bff;
+    color: white;
+}
+
+.light-mode form {
+    background: white;
+    color: #333;
+}
+
+.light-mode select,
+.light-mode button {
+    background: white;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.light-mode button:hover {
+    background: #e0e0e0;
+}
+
+/* Modo escuro */
+.dark-mode {
+    background: #222;
+    color: white;
+}
+
+.dark-mode header {
+    background: #111;
+    color: white;
+}
+
+.dark-mode form {
+    background: #333;
+    color: white;
+}
+
+.dark-mode select,
+.dark-mode button {
+    background: #444;
+    color: white;
+    border: 1px solid #666;
+}
+
+.dark-mode button:hover {
+    background: #555;
+}
+
+/* Cabeçalho */
+header {
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Formulário */
+form {
+    margin: 20px auto;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Botão no final */
+.btn-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #218838;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usuários</title>
+  <link rel="stylesheet" href="usuariosdashboard.css">
+  <script defer src="usuariosdashboard.js"></script>
+</head>
+<body>
+  <header>
+    <h1>👥 Usuários</h1>
+  </header>
+
+  <main>
+    <section class="info-automatica">
+      <p><strong>Nota:</strong> Um usuário anônimo é adicionado automaticamente a cada nova visita à página.</p>
+    </section>
+
+    <section class="adicionar-usuario">
+      <h2>Adicionar Novo Usuário</h2>
+      <form id="add-user-form">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <section class="usuarios-container">
+      <h2>Lista de Usuários</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="lista-usuarios"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Informações confidenciais ENIAC</p>
+  </footer>
+
+  <div class="botao-container">
+    <a href="dashboard.html" class="botao-voltar">Voltar</a>
+  </div>
+</body>
+</html>

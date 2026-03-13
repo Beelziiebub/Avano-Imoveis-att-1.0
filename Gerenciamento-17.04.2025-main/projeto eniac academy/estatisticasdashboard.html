@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estatísticas</title>
+    <link rel="stylesheet" href="estatisticasdashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="estatisticasdashboard.js"></script>
+</head>
+<body>
+    <header>
+        <h1>📊 Estatísticas</h1>
+    </header>
+
+    <main>
+        <section class="stats-container">
+            <div class="card">
+                <h2>📈 Crescimento</h2>
+                <p>Veja o crescimento da plataforma ao longo dos meses.</p>
+                <canvas id="grafico"></canvas>
+            </div>
+
+            <div class="card">
+                <h2>👥 Usuários Ativos</h2>
+                <p>Usuários ativos neste mês.</p>
+                <span id="usuariosAtivos">0</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Informações confidenciais ENIAC</p>
+    </footer>
+
+    <div class="botao-container">
+        <a href="dashboard.html" class="botao-voltar">Voltar</a>
+    </div>
+</body>
+</html>

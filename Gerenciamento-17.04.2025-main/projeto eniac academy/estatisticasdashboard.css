@@ -1,0 +1,123 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom right, #e0e7ff, #f3f4f6); /* azul suave e neutro */
+    color: #1f2937; /* cinza escuro */
+    text-align: center;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background: #4b0082; /* tom de roxo mais fechado */
+    color: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Container principal */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 24px;
+}
+
+/* Cartões */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    width: 320px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    margin-bottom: 12px;
+    color: #4b0082;
+    font-size: 1.4rem;
+}
+
+/* Usuários Ativos */
+#usuariosAtivos {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #4b0082;
+}
+
+/* Gráfico */
+.grafico-container {
+    margin-top: 50px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+canvas#grafico {
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background: #4b0082;
+    color: white;
+    border-radius: 12px;
+    font-size: 0.9rem;
+}
+
+/* Botão voltar */
+.botao-container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 16px;
+    color: white;
+    background-color: #1e40af; /* azul escuro */
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botao-voltar:hover {
+    background-color: #1a2e80;
+    transform: translateY(-2px);
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grafico-container {
+        width: 95%;
+    }
+}

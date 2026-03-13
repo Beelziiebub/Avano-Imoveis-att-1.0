@@ -1,0 +1,306 @@
+/* Resetando estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.title {
+    align-items: center;
+    text-align: center;
+    color: #000000;
+    font-size: 1.0;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: "Arial", sans-serif;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+    background: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Container principal do dashboard */
+.dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar fixa */
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 15px 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Botão Sair */
+#Logout {
+    width: calc(100% - 40px);
+    margin: 20px auto;
+    padding: 12px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#Logout i {
+    font-size: 18px;
+}
+
+#Logout:hover {
+    background: #c0392b;
+    transform: scale(1.05);
+}
+
+/* Conteúdo principal */
+main {
+    margin-left: 270px;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Botão modo escuro */
+#dark-mode-toggle {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Estatísticas */
+.Stats {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Gráfico */
+.charts {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Tabela de Usuários */
+.user-table {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#export {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#export:hover {
+    background: #2980b9;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Tema Escuro */
+.dark-mode {
+    background-color: #121212;
+    color: #eee;
+}
+
+.dark-mode .sidebar {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+.dark-mode .card,
+.dark-mode .charts,
+.dark-mode .user-table {
+    background-color: #1f1f1f;
+    color: #eee;
+    border: 1px solid #444;
+}
+
+.dark-mode main {
+    background: #121212;
+}
+
+.dark-mode header {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+.dark-mode #Logout {
+    background-color: #c0392b;
+}
+
+.dark-mode #Logout:hover {
+    background-color: #a93226;
+}
+
+.dark-mode #export {
+    background: #2980b9;
+}
+
+.dark-mode #export:hover {
+    background: #1c598a;
+}
+
+.dark-mode #search {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode table, 
+.dark-mode th, 
+.dark-mode td {
+    border-color: #444;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: relative;
+        height: auto;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .Stats {
+        flex-direction: column;
+    }
+}
+
+
+/* Transições suaves */
+.sidebar,
+main,
+header,
+.card,
+.charts,
+.user-table {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Ajuste para telas menores no modo escuro */
+@media (max-width: 768px) {
+    .dark-mode main {
+        background: #1e1e1e;
+    }
+}
